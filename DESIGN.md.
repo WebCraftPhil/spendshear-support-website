@@ -1,0 +1,203 @@
+# DESIGN.md — SpendShear
+
+## Product Personality
+SpendShear should feel:
+- Calm
+- Trustworthy
+- Premium but simple
+- Personal, not corporate
+- Financial wellness, not “bro finance”
+
+Keywords:
+minimal, warm fintech, Apple-like polish, subtle depth, breathing room
+
+---
+
+# Design Direction
+
+## Visual Inspiration
+Blend:
+- Apple product pages simplicity
+- Linear interaction polish
+- Stripe dashboard elegance
+- Modern budgeting app warmth
+
+Avoid:
+- Generic startup gradients
+- Crypto aesthetics
+- Banking enterprise stiffness
+- Overly playful fintech cartoon styles
+
+---
+
+# Color System
+
+## Base
+Background: #FAFBFC
+Surface: #FFFFFF
+Text Primary: #111827
+Text Secondary: #6B7280
+Border: #E5E7EB
+
+## Brand
+Primary: #2563EB
+Primary Hover: #1D4ED8
+
+## Accent
+Success: #16A34A
+Warning: #F59E0B
+Insight Purple: #7C3AED
+
+Use color sparingly.
+
+---
+
+# Typography
+
+Headlines:
+- Inter Tight
+- Large
+- Strong hierarchy
+- Generous whitespace
+
+Body:
+- Inter
+- 16–18px
+- Comfortable line height
+
+Style:
+- Sentence case only
+- No excessive bolding
+- Numbers large and elegant
+
+---
+
+# Layout Principles
+
+- Max width 1200px
+- Generous whitespace
+- 8-point spacing system
+- Sections feel editorial, not cramped
+- Mobile-first
+
+Section rhythm:
+Hero
+Features
+Screenshots
+Trust
+FAQ
+Footer
+
+---
+
+# Hero Direction
+
+Left:
+Clear value prop
+
+Headline:
+Track spending.
+Build better money habits.
+
+Subheadline:
+A simple, beautiful way to manage expenses, budgets, and spending insights.
+
+Primary CTA:
+Download on App Store
+
+Secondary:
+View Features
+
+Right:
+Floating app mockup
+Soft glass card background
+Subtle motion allowed
+
+---
+
+# Components
+
+## Buttons
+Rounded-xl
+Soft shadow
+Smooth hover lift
+Fast transitions
+
+## Cards
+2xl radius
+Soft borders
+Very light shadows
+Financial stat cards should feel premium
+
+## Navigation
+Sticky transparent nav
+Blur on scroll
+Minimal links
+
+---
+
+# Motion
+Use restrained motion only:
+- fade up
+- micro hover
+- subtle card parallax
+- smooth scroll
+
+No flashy animations.
+
+---
+
+# Screenshots Section
+Use device mockups in layered stack.
+
+Add short headlines:
+Know where your money goes
+Build smarter budgets
+See spending trends instantly
+
+---
+
+# Trust Section
+Include:
+- Privacy focused
+- Simple support
+- No unnecessary data collection
+
+Use icon + short copy blocks.
+
+---
+
+# Visual Style Rules
+Prefer:
+- Soft shadows
+- Thin borders
+- Glassmorphism only lightly
+- Elegant charts
+- Plenty of negative space
+
+Avoid:
+- Heavy neumorphism
+- Loud gradients
+- Dashboard clutter
+- Dense tables
+
+---
+
+# Code Preferences
+Use:
+- Tailwind
+- Framer Motion for subtle motion
+- Accessible semantic components
+- Reusable section components
+
+Component quality should resemble premium SaaS landing pages.
+
+---
+
+# Conversion Goal
+Visitors should feel:
+1. This app looks trustworthy
+2. This feels premium
+3. I want to try this
+
+Every design choice should support those three outcomes.
