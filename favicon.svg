@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="SpendShear favicon">
+  <defs>
+    <linearGradient id="bg" x1="64" y1="48" x2="448" y2="464" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4f8ef7"/>
+      <stop offset="1" stop-color="#1234a3"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="128" y1="112" x2="336" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="32" y="32" width="448" height="448" rx="120" fill="url(#bg)"/>
+  <path d="M154 160c0-44 36-80 80-80h92c18 0 32 14 32 32s-14 32-32 32h-90c-8 0-14 6-14 14 0 9 7 13 18 18l84 38c42 19 70 50 70 98 0 74-60 128-142 128h-108c-18 0-32-14-32-32s14-32 32-32h106c44 0 72-20 72-54 0-21-12-37-40-49l-83-36c-49-22-75-50-75-77Z" fill="#f8fbff"/>
+  <path d="M98 414c64-11 104-46 128-98 14-31 38-61 78-89 34-23 70-36 110-39" fill="none" stroke="url(#shine)" stroke-width="24" stroke-linecap="round"/>
+</svg>
